@@ -12,7 +12,7 @@ Trabajo de investigación e implementación en Python (Jupyter Notebook) sobre i
 
 | Archivo | Descripción | Colab |
 | :--- | :--- | :--- |
-| `Splines_Cubicos_MPJA.ipynb` | Marco teórico (Definición 3.10, Teoremas 3.11–3.12), partición geométrica del contorno, implementación de los Algoritmos 3.4 y 3.5, ecuaciones por tramos en LaTeX con `sympy`, tablas de coeficientes, comparativa frente a un polinomio global de grado 17, gráficas y conclusiones. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angelvaloro09/Metodos-numericos-splines/blob/main/Splines_Cubicos_MPJA.ipynb) |
+| `Splines_Cubicos_MPJA.ipynb` | Marco teórico (Definición 3.10, Teoremas 3.11–3.12), partición geométrica del contorno, implementación de los Algoritmos 3.4 y 3.5, ecuaciones por tramos en LaTeX con `sympy`, tablas de coeficientes, comparativa frente a un polinomio global de grado 17, gráficas y conclusiones. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Arturo215/Metodos-numericos-/blob/main/Splines_Cubicos_MPJA.ipynb) |
 
 ## Referencia
 
